@@ -1,0 +1,41 @@
+# Kit de redes de Vinku
+
+Lo usa la tarea semanal «Vinku: posts de la semana» (cada lunes) y cualquiera que prepare posts a mano.
+
+## Formato
+
+- Post: 1080 × 1350 px (4:5). Historia/destacada: 1080 × 1920 px.
+- Cada post es un `.html` con un único `<div>` con ancho y alto fijos en su estilo, sin scripts ni imágenes externas. Copia la estructura de `ejemplos/` y cambia textos y datos.
+- `python3 render.py <carpeta>` genera los PNG y avisa si algún texto se sale del lienzo (si pasa, acorta el texto; no bajes el tamaño de letra). Una maqueta de móvil que se corta abajo a propósito se marca con `data-bleed`.
+
+## Sistema visual
+
+| Uso | Color |
+|---|---|
+| Fondo principal (azul petróleo) | `#1E5470` |
+| Fondo claro (crema) | `#FBF6EF` · tarjetas `#FFFFFF` con borde `#E6D9C8` |
+| Acento (terracota) | `#C4532F` · claro `#E0714B` · rosado sobre azul `#F6DDD2` |
+| Texto oscuro / secundario | `#2A211B` / `#6B5E53` |
+| Verde «bien» | `#4E6830` · chip neutro `#F1DFC8` |
+
+- Titulares: Fraunces 600, 72–84 px, con la segunda mitad en cursiva 500 y color `#F6DDD2` (sobre azul) o `#C4532F` (sobre crema).
+- Texto: DM Sans 400–700. Etiqueta superior en mayúsculas, 26 px, 700, espaciado 3 px.
+- Logo arriba a la derecha: los dos anillos (terracota `#E0714B` + blanco) y «vinku» en Fraunces 600.
+- Si se enseña una pantalla del panel, lleva el chip «Datos de ejemplo» y nombres inventados.
+
+## Voz
+
+- Tú a tú, frases cortas, beneficios concretos de un negocio real (peluquería, restaurante, taller, tienda, almacén, clínica…). Nada de jerga técnica ni «IA» como reclamo vacío.
+- Frases que sí: «Hablas siempre con Julio.» · «Funciona con la caja que ya tienes: no tienes que cambiar tu TPV.» · «Te lo dejamos montado con tus datos.» · «Pide una demo en vinku.es».
+- Nunca: «para los 5 primeros clientes», «compatible con tu TPV», «Castellón», «negocios locales», precios inventados, promesas de resultados («duplica tus ventas»), testimonios o clientes inventados, nombres de clientes reales, «factura» para partes de trabajo.
+- Posicionamiento nacional: negocios de toda España.
+- Pie: 2–4 frases + llamada a la acción suave + 3 hashtags del nicho + los comunes `#software #pymes #autonomos #negocios #automatizacion #vinku`.
+
+## Ideas de contenido (rotar)
+
+1. Una pantalla del panel por nicho (Hoy, sala del restaurante, agenda de la peluquería, presupuesto del taller, stock de la tienda, picking del almacén, fichaje del equipo).
+2. Un problema cotidiano y cómo se resuelve («WhatsApp a las 23:47»).
+3. Preguntas frecuentes («¿Tengo que cambiar de caja?», «¿Y si no me sirve?» → «Te lo dejo montado y, si no te sirve, lo dejas»).
+4. Cómo trabajamos: visita en persona, montaje con sus datos, hablas siempre con Julio.
+
+Ver la serie publicada en `../2026-12-serie-panel/` para no repetir.
