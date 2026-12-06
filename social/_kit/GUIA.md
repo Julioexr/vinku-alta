@@ -5,7 +5,7 @@ Lo usa la tarea semanal «Vinku: posts de la semana» (cada lunes) y cualquiera 
 ## Formato
 
 - Post: 1080 × 1350 px (4:5). Historia/destacada: 1080 × 1920 px.
-- Cada post es un `.html` con un único `<div>` con ancho y alto fijos en su estilo, sin scripts ni imágenes externas. Copia la estructura de `ejemplos/` y cambia textos y datos.
+- Cada post es un `.html` con un único `<div>` con ancho y alto fijos en su estilo, sin scripts ni imágenes externas. Copia la estructura de `ejemplos/` y cambia textos y datos. Mira el PNG antes de darlo por bueno.
 - `python3 render.py <carpeta>` genera los PNG y avisa si algún texto se sale del lienzo (si pasa, acorta el texto; no bajes el tamaño de letra). Una maqueta de móvil que se corta abajo a propósito se marca con `data-bleed`.
 
 ## Sistema visual
@@ -20,7 +20,7 @@ Lo usa la tarea semanal «Vinku: posts de la semana» (cada lunes) y cualquiera 
 
 - Titulares: Fraunces 600, 72–84 px, con la segunda mitad en cursiva 500 y color `#F6DDD2` (sobre azul) o `#C4532F` (sobre crema).
 - Texto: DM Sans 400–700. Etiqueta superior en mayúsculas, 26 px, 700, espaciado 3 px.
-- Logo arriba a la derecha: los dos anillos (terracota `#E0714B` + blanco) y «vinku» en Fraunces 600.
+- **Logo: solo el actual (v2), los dos eslabones que forman una V + «vinku»**, copiado tal cual de `logo/vinku-logo-horizontal.svg` (sobre fondo claro) o `logo/vinku-logo-horizontal-claro.svg` (sobre el azul `#1E5470`), unos 52–64 px de alto, arriba. Está en `ejemplos/01-portada.html`, `02-hoy.html` y `09-caja.html`. **Nunca** los dos círculos/anillos ni «vinku» escrito en Fraunces: es el logo antiguo.
 - Si se enseña una pantalla del panel, lleva el chip «Datos de ejemplo» y nombres inventados.
 
 ## Voz
