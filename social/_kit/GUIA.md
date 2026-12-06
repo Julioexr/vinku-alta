@@ -39,3 +39,11 @@ Lo usa la tarea semanal «Vinku: posts de la semana» (cada lunes) y cualquiera 
 4. Cómo trabajamos: visita en persona, montaje con sus datos, hablas siempre con Julio.
 
 Ver la serie publicada en `../2026-12-serie-panel/` para no repetir.
+
+## Reel semanal (vídeo 9:16)
+
+- Plantilla: `reel/ejemplo-2347.html` (1080 × 1920, 16 s). Cada elemento animado lleva `data-in` (segundo en que entra), `data-out` (opcional) y `data-anim` (`up`, `fade`, `pop`, `left`); la duración va en `<body data-duration>`. Ábrela en el navegador para verla en movimiento.
+- Grabar: `python3 reel/render_reel.py reel/<nombre>.html social/<semana>/reel.mp4` (30 fps, H.264, sin audio; la música se elige en Instagram al aprobarlo si se quiere).
+- Guion: gancho en los 2 primeros segundos (una escena real: «Son las 23:47»), la pantalla del panel haciendo el trabajo y cierre con logo, «Pide una demo en vinku.es» y «Hablas siempre con Julio». 12–20 s.
+- Zonas seguras: nada importante en los 250 px de arriba, los 420 px de abajo ni los 140 px de la derecha.
+- Si algún vídeo lleva avatar o voz hechos con IA que parezcan una persona real, se marca como contenido de IA (`isAiGenerated: true` en Metricool y «Vídeo hecho con IA» en el texto).
