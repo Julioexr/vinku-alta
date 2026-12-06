@@ -31,6 +31,10 @@ Lo usa la tarea semanal «Vinku: posts de la semana» (cada lunes) y cualquiera 
 - Posicionamiento nacional: negocios de toda España.
 - Pie: 2–4 frases + llamada a la acción suave + 3 hashtags del nicho + los comunes `#software #pymes #autonomos #negocios #automatizacion #vinku`.
 
+## Formato «anuncio de servicios»
+
+`ejemplos/anuncio-servicios.html`: fondo azul, logo claro, titular grande, 6 tarjetas con icono (lo que hace Vinku), una frase de confianza y un solo botón de acción («Diagnóstico gratis»). Sirve como post fijado, como historia (recolocando a 1080 × 1920) o como base para anuncios cuando se reactiven. Un único botón, nunca años de experiencia ni cifras que no podamos demostrar.
+
 ## Ideas de contenido (rotar)
 
 1. Una pantalla del panel por nicho (Hoy, sala del restaurante, agenda de la peluquería, presupuesto del taller, stock de la tienda, picking del almacén, fichaje del equipo).
