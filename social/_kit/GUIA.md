@@ -51,3 +51,11 @@ Ver la serie publicada en `../2026-12-serie-panel/` para no repetir.
 - Guion: gancho en los 2 primeros segundos (una escena real: «Son las 23:47»), la pantalla del panel haciendo el trabajo y cierre con logo, «Pide una demo en vinku.es» y «Te lo dejamos funcionando». 12–20 s.
 - Zonas seguras: nada importante en los 250 px de arriba, los 420 px de abajo ni los 140 px de la derecha.
 - Si algún vídeo lleva avatar o voz hechos con IA que parezcan una persona real, se marca como contenido de IA (`isAiGenerated: true` en Metricool y «Vídeo hecho con IA» en el texto).
+
+## Historias y Facebook
+
+Metricool no tiene la opción de Meta Business Suite «compartir también en historias»: cada historia es una publicación aparte.
+
+- Cada post va a **Instagram y a la página de Facebook** (providers instagram + facebook, tipo POST en los dos). El reel, tipo REEL en los dos.
+- Cada post lleva **su historia a la misma hora** (tipo STORY en Instagram y Facebook, sin texto).
+- Formato de historia: 1080×1920, fondo crema, logo v2 arriba, la imagen del post en el centro y «Pide tu demo en vinku.es» abajo. Nada importante en los 250 px de arriba y de abajo (los tapa la app). Modelo: `social/2026-12-serie-panel/historias/`.
