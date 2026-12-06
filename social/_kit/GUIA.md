@@ -26,8 +26,8 @@ Lo usa la tarea semanal «Vinku: posts de la semana» (cada lunes) y cualquiera 
 ## Voz
 
 - Tú a tú, frases cortas, beneficios concretos de un negocio real (peluquería, restaurante, taller, tienda, almacén, clínica…). Nada de jerga técnica ni «IA» como reclamo vacío.
-- Frases que sí: «Hablas siempre con Julio.» · «Funciona con la caja que ya tienes: no tienes que cambiar tu TPV.» · «Te lo dejamos montado con tus datos.» · «Pide una demo en vinku.es».
-- Nunca: «para los 5 primeros clientes», «compatible con tu TPV», «Castellón», «negocios locales», precios inventados, promesas de resultados («duplica tus ventas»), testimonios o clientes inventados, nombres de clientes reales, «factura» para partes de trabajo.
+- Frases que sí: «Funciona con la caja que ya tienes: no tienes que cambiar tu TPV.» · «Te lo dejamos montado con tus datos.» · «Pide una demo en vinku.es» · «Soporte por WhatsApp en 24 h laborables» · «Sin permanencia».
+- Nunca: «Hablas siempre con Julio», «hablas conmigo» ni prometer que siempre atiende una persona (vendemos asistentes de IA y de voz), «para los 5 primeros clientes», «compatible con tu TPV», «Castellón», «negocios locales», precios inventados, promesas de resultados («duplica tus ventas»), testimonios o clientes inventados, nombres de clientes reales, «factura» para partes de trabajo.
 - Posicionamiento nacional: negocios de toda España.
 - Pie: 2–4 frases + llamada a la acción suave + 3 hashtags del nicho + los comunes `#software #pymes #autonomos #negocios #automatizacion #vinku`.
 
@@ -36,7 +36,7 @@ Lo usa la tarea semanal «Vinku: posts de la semana» (cada lunes) y cualquiera 
 1. Una pantalla del panel por nicho (Hoy, sala del restaurante, agenda de la peluquería, presupuesto del taller, stock de la tienda, picking del almacén, fichaje del equipo).
 2. Un problema cotidiano y cómo se resuelve («WhatsApp a las 23:47»).
 3. Preguntas frecuentes («¿Tengo que cambiar de caja?», «¿Y si no me sirve?» → «Te lo dejo montado y, si no te sirve, lo dejas»).
-4. Cómo trabajamos: visita en persona, montaje con sus datos, hablas siempre con Julio.
+4. Cómo trabajamos: visita en persona, montaje con sus datos, soporte por WhatsApp en 24 h laborables.
 
 Ver la serie publicada en `../2026-12-serie-panel/` para no repetir.
 
@@ -44,6 +44,6 @@ Ver la serie publicada en `../2026-12-serie-panel/` para no repetir.
 
 - Plantilla: `reel/ejemplo-2347.html` (1080 × 1920, 16 s). Cada elemento animado lleva `data-in` (segundo en que entra), `data-out` (opcional) y `data-anim` (`up`, `fade`, `pop`, `left`); la duración va en `<body data-duration>`. Ábrela en el navegador para verla en movimiento.
 - Grabar: `python3 reel/render_reel.py reel/<nombre>.html social/<semana>/reel.mp4` (30 fps, H.264, sin audio; la música se elige en Instagram al aprobarlo si se quiere).
-- Guion: gancho en los 2 primeros segundos (una escena real: «Son las 23:47»), la pantalla del panel haciendo el trabajo y cierre con logo, «Pide una demo en vinku.es» y «Hablas siempre con Julio». 12–20 s.
+- Guion: gancho en los 2 primeros segundos (una escena real: «Son las 23:47»), la pantalla del panel haciendo el trabajo y cierre con logo, «Pide una demo en vinku.es» y «Te lo dejamos funcionando». 12–20 s.
 - Zonas seguras: nada importante en los 250 px de arriba, los 420 px de abajo ni los 140 px de la derecha.
 - Si algún vídeo lleva avatar o voz hechos con IA que parezcan una persona real, se marca como contenido de IA (`isAiGenerated: true` en Metricool y «Vídeo hecho con IA» en el texto).
