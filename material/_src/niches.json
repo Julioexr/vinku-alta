@@ -1,0 +1,1395 @@
+{
+ "peluquerias": {
+  "path": "/peluquerias",
+  "formNiche": "hair",
+  "hero": {
+   "eyebrow": "Para peluquerías y centros de estética",
+   "title": "Son las 23:47. Tu salón está cerrado. Tu agenda, no.",
+   "subtitle": "Un asistente contesta tus WhatsApp, entiende lo que te piden con sus palabras, ofrece huecos reales de tu agenda y deja la cita reservada. Tú, con las manos en el tinte.",
+   "trust": [
+    "Sin permanencia",
+    "Te lo dejamos funcionando",
+    "Soporte en 24 h laborables"
+   ]
+  },
+  "pains": {
+   "title": "¿Te suena?",
+   "items": [
+    {
+     "title": "Tienes las manos en un tinte y el móvil no para.",
+     "text": "Lo dejas para luego. Luego son las 21:00 y ya han reservado en otro sitio."
+    },
+    {
+     "title": "«¿Tenéis hueco mañana?» a las 23:00.",
+     "text": "Contestas a la mañana siguiente, con el café, y el hueco se queda vacío."
+    },
+    {
+     "title": "Clientas que se olvidan de la cita.",
+     "text": "Una silla vacía de dos horas es dinero que no vuelve. Y nadie llamó para avisar."
+    }
+   ]
+  },
+  "steps": {
+   "title": "Pensado para cómo funciona un salón, no una agenda cualquiera",
+   "items": [
+    {
+     "title": "Entiende lo que te piden",
+     "text": "«Arreglarme las puntas», «un cambio de look», notas de voz… lo convierte en tus servicios, con su duración."
+    },
+    {
+     "title": "Mira tu agenda real",
+     "text": "Ofrece solo huecos libres, con quién de tu equipo, y aprovecha la pausa del tinte."
+    },
+    {
+     "title": "Reserva y te avisa",
+     "text": "La cita aparece en tu panel con un aviso de «Nueva reserva». Si no sabe algo, te pasa la conversación."
+    },
+    {
+     "title": "Recuerda y recupera",
+     "text": "Recordatorio el día antes. Si alguien cancela, el hueco vuelve a estar libre para la siguiente."
+    }
+   ]
+  },
+  "panelFeatures": [
+   "Calendario semanal por profesional",
+   "Clientas con sus citas",
+   "Conversaciones del asistente y botón para contestar tú",
+   "Resumen del mes: reservas, cancelaciones, clientas que repiten"
+  ],
+  "panelTitle": "Tu salón, en un panel",
+  "compare": {
+   "without": {
+    "title": "Sin Vinku",
+    "items": [
+     "Contestas WhatsApp entre clienta y clienta.",
+     "Los mensajes que contestas tarde acaban reservando en otro salón.",
+     "Huecos vacíos por olvidos.",
+     "La agenda, en una libreta o en tu cabeza."
+    ]
+   },
+   "with": {
+    "title": "Con Vinku",
+    "items": [
+     "El asistente contesta al momento, de día y de noche.",
+     "Reserva solo en huecos reales y te avisa.",
+     "Recordatorio el día antes; si cancelan, el hueco se libera.",
+     "Todo en tu panel, y tú decides cuándo entrar."
+    ]
+   }
+  },
+  "pricing": {
+   "title": "Precio claro, sin permanencia",
+   "plans": [
+    {
+     "eyebrow": "PARA ORGANIZARTE",
+     "name": "Panel",
+     "price": "49 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 290 € · una sola vez",
+     "features": [
+      "Agenda por profesional y reservas online",
+      "Recordatorios con Confirmo / Cambiar / Anular",
+      "Control de ventas y resumen diario",
+      "Petición de reseñas"
+     ]
+    },
+    {
+     "eyebrow": "RECOMENDADO",
+     "name": "Atención 24/7",
+     "price": "99 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 690 € · una sola vez",
+     "features": [
+      "Todo lo del Panel",
+      "Asistente de WhatsApp y web 24/7",
+      "Reservas en tu agenda y avisos",
+      "Revisión mensual del asistente"
+     ],
+     "featured": true,
+     "cta": "Pide tu demo con tus servicios"
+    },
+    {
+     "eyebrow": "WEB + ASISTENTE",
+     "name": "Completo",
+     "price": "129 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 990 € · una sola vez",
+     "features": [
+      "Todo lo de Atención 24/7",
+      "Web con dominio .es",
+      "Ficha de Google revisada",
+      "Mejor precio que por separado"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "lead": "Lanzamiento:",
+     "text": "30 % de descuento en la puesta en marcha."
+    },
+    {
+     "text": "Precios sin IVA · Sin permanencia (aviso de 15 días) · Hasta 2 cambios al mes incluidos"
+    }
+   ]
+  },
+  "faq": [
+   {
+    "q": "¿Mis clientas sabrán que hablan con un asistente?",
+    "a": "Sí. Se presenta como el asistente del salón. Es lo honesto y lo que pide la ley."
+   },
+   {
+    "q": "¿Y si no sabe contestar algo?",
+    "a": "Te pasa la conversación con un resumen y te avisa en el móvil. Contestas tú cuando puedas."
+   },
+   {
+    "q": "¿Puedo mantener mi número de WhatsApp?",
+    "a": "Sí, si usas WhatsApp Business: lo conectamos a tu número y sigues viendo las conversaciones en tu móvil. Si usas el WhatsApp normal, te ayudamos a pasarte a Business sin perder tus chats."
+   },
+   {
+    "q": "¿Tengo que saber de tecnología?",
+    "a": "No. Lo montamos con tus servicios y tu equipo, y te enseñamos el panel en 15 minutos."
+   }
+  ]
+ },
+ "panaderias": {
+  "path": "/panaderias",
+  "formNiche": "bakery",
+  "hero": {
+   "eyebrow": "Para panaderías y pastelerías",
+   "title": "Estás con la hornada. Los encargos del roscón entran solos.",
+   "subtitle": "Tus clientes encargan el roscón, la tarta o la mona por WhatsApp o desde tu web, a cualquier hora. Tú solo aceptas el pedido con un toque.",
+   "trust": [
+    "Sin permanencia",
+    "Te lo dejamos funcionando",
+    "Soporte en 24 h laborables"
+   ]
+  },
+  "pains": {
+   "title": "¿Te suena?",
+   "items": [
+    {
+     "title": "El teléfono suena en plena hornada",
+     "text": "Tienes las manos en la masa y el encargo se queda sin coger."
+    },
+    {
+     "title": "Encargos apuntados en papelitos",
+     "text": "Y el día 5 de enero falta un roscón o sobra otro."
+    },
+    {
+     "title": "Colas y prisas en las fechas fuertes",
+     "text": "Reyes, Pascua y comuniones se te juntan sin saber cuánto hacer."
+    }
+   ]
+  },
+  "steps": {
+   "title": "Así llegan los encargos, ordenados",
+   "items": [
+    {
+     "title": "Te piden a cualquier hora",
+     "text": "Por WhatsApp, desde tu web o con el QR del mostrador."
+    },
+    {
+     "title": "El asistente lo recoge todo",
+     "text": "Producto, tamaño, relleno, texto de la tarta, día y hora de recogida, nombre y teléfono."
+    },
+    {
+     "title": "Tú aceptas con un toque",
+     "text": "Aceptar, Proponer otro día o Rechazar. El cliente recibe tu respuesta."
+    },
+    {
+     "title": "Recordatorio el día antes",
+     "text": "Y menos encargos olvidados."
+    }
+   ]
+  },
+  "panelFeatures": [
+   "Encargos agrupados por día y franja de recogida",
+   "Aceptar, proponer otro día o rechazar con un toque",
+   "Contador por producto y día, con máximo (roscones, tartas…)",
+   "Conversaciones del asistente y botón para contestar tú"
+  ],
+  "panelTitle": "Tu obrador, en un panel",
+  "compare": {
+   "without": {
+    "title": "Sin Vinku",
+    "items": [
+     "Encargos por teléfono en plena hornada",
+     "Papelitos y WhatsApps sueltos",
+     "No sabes cuántos roscones hacer hasta el último día"
+    ]
+   },
+   "with": {
+    "title": "Con Vinku",
+    "items": [
+     "Pedidos ordenados por día y hora",
+     "Aceptas o propones otro día con un toque",
+     "Sabes cuántos llevas de cada producto y cierras cuando llegas al máximo"
+    ]
+   }
+  },
+  "pricing": {
+   "title": "Precio claro, sin permanencia",
+   "plans": [
+    {
+     "eyebrow": "PARA QUE TE ENCUENTREN",
+     "name": "Presencia",
+     "price": "35 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 490 € · una sola vez",
+     "features": [
+      "Web con dominio .es",
+      "Ficha de Google revisada",
+      "Panel con pedidos apuntados a mano",
+      "Petición de reseñas"
+     ]
+    },
+    {
+     "eyebrow": "RECOMENDADO",
+     "name": "Encargos 24/7",
+     "price": "59 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 390 € · una sola vez",
+     "features": [
+      "Asistente de WhatsApp y web para encargos",
+      "Aceptar / Otro día / Rechazar con un toque",
+      "Antelación mínima y máximo de pedidos por día",
+      "Cartel con código QR para la tienda",
+      "Panel con resumen diario"
+     ],
+     "featured": true,
+     "cta": "Pide tu demo con tus productos"
+    },
+    {
+     "eyebrow": "WEB + ASISTENTE",
+     "name": "Completo",
+     "price": "89 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 790 € · una sola vez",
+     "features": [
+      "Todo lo de Presencia",
+      "Todo lo de Encargos 24/7",
+      "Mejor precio que por separado"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "lead": "Lanzamiento:",
+     "text": "30 % de descuento en la puesta en marcha."
+    },
+    {
+     "text": "Precios sin IVA · Sin permanencia (aviso de 15 días) · Hasta 2 cambios al mes incluidos"
+    }
+   ]
+  },
+  "faq": [
+   {
+    "q": "¿Y si me preguntan por alérgenos?",
+    "a": "El asistente nunca garantiza que algo sea “sin” un alérgeno. Informa solo de lo que tú le indiques y, si hay dudas, te pasa la conversación."
+   },
+   {
+    "q": "¿Puedo limitar cuántos roscones acepto?",
+    "a": "Sí. Pones un máximo por producto y día, la antelación mínima y los días cerrados. Al llegar al máximo, ofrece otro día."
+   },
+   {
+    "q": "¿El asistente confirma el pedido solo?",
+    "a": "No. Recoge todos los datos y te lo pasa; tú lo aceptas, propones otro día o lo rechazas, y el cliente recibe tu respuesta."
+   },
+   {
+    "q": "¿Mis clientes sabrán que hablan con un asistente?",
+    "a": "Sí. Se presenta como el asistente de la pastelería. Es lo honesto y lo que pide la ley."
+   }
+  ]
+ },
+ "fisioterapia": {
+  "path": "/fisioterapia",
+  "formNiche": "physio",
+  "hero": {
+   "eyebrow": "Para fisioterapia y osteopatía",
+   "title": "Tienes las manos en un paciente. Tu agenda se sigue llenando.",
+   "subtitle": "Un asistente contesta los WhatsApp de tus pacientes, entiende qué les pasa con sus palabras, ofrece huecos reales y deja la sesión reservada. Tú, con las manos en el paciente.",
+   "trust": [
+    "Sin permanencia",
+    "Te lo dejamos funcionando",
+    "Soporte en 24 h laborables"
+   ]
+  },
+  "pains": {
+   "title": "¿Te suena?",
+   "items": [
+    {
+     "title": "Tienes las manos en un paciente y el móvil no para.",
+     "text": "Lo contestas al terminar la sesión y ya ha pedido cita en otra clínica."
+    },
+    {
+     "title": "Sesiones a las que nadie viene.",
+     "text": "Un hueco de 45 minutos sin avisar es una sesión perdida."
+    },
+    {
+     "title": "Las mismas preguntas a todas horas.",
+     "text": "¿Cuánto cuesta la sesión? ¿Trabajáis con mutuas? ¿Hay aparcamiento?"
+    }
+   ]
+  },
+  "steps": {
+   "title": "Cómo funciona",
+   "items": [
+    {
+     "title": "Entiende lo que le pasa",
+     "text": "“Me duele la rodilla al correr”, “quiero la sesión del bono”… lo convierte en tu servicio y su duración, sin dar diagnósticos."
+    },
+    {
+     "title": "Mira tu agenda real",
+     "text": "Ofrece solo huecos libres de cada fisioterapeuta, con el tiempo de cada tratamiento."
+    },
+    {
+     "title": "Reserva y te avisa",
+     "text": "La sesión aparece en tu panel con un aviso de «Nueva reserva». Si no sabe algo, te pasa la conversación."
+    },
+    {
+     "title": "Recuerda la cita",
+     "text": "Recordatorio el día antes. Si alguien cancela, el hueco vuelve a estar libre."
+    }
+   ]
+  },
+  "panelFeatures": [
+   "Agenda por fisioterapeuta, por día o por semana",
+   "Pacientes con sus citas y bonos en la nota",
+   "Reserva online sin descargar ninguna app",
+   "Recordatorio el día antes con Confirmo / Cambiar / Anular"
+  ],
+  "panelTitle": "Tu clínica, en un panel",
+  "compare": {
+   "without": {
+    "title": "Sin Vinku",
+    "items": [
+     "Contestas WhatsApp entre paciente y paciente.",
+     "Los mensajes que contestas tarde acaban pidiendo cita en otra clínica.",
+     "Huecos vacíos por olvidos.",
+     "Las mismas preguntas una y otra vez."
+    ]
+   },
+   "with": {
+    "title": "Con Vinku",
+    "items": [
+     "El asistente contesta al momento, de día y de noche.",
+     "Reserva solo en huecos reales y te avisa.",
+     "Recordatorio el día antes; si cancelan, el hueco se libera.",
+     "Precios, horarios y mutuas, respondidos con tus datos."
+    ]
+   }
+  },
+  "pricing": {
+   "title": "Precio claro, sin permanencia",
+   "plans": [
+    {
+     "eyebrow": "PARA ORGANIZARTE",
+     "name": "Panel",
+     "price": "49 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 290 € · una sola vez",
+     "features": [
+      "Agenda por fisioterapeuta y reservas online",
+      "Recordatorios con Confirmo / Cambiar / Anular",
+      "Control de ventas y resumen diario",
+      "Petición de reseñas"
+     ]
+    },
+    {
+     "eyebrow": "RECOMENDADO",
+     "name": "Atención 24/7",
+     "price": "99 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 690 € · una sola vez",
+     "features": [
+      "Todo lo del Panel",
+      "Asistente de WhatsApp y web 24/7",
+      "Reservas en tu agenda y avisos",
+      "Revisión mensual del asistente"
+     ],
+     "featured": true,
+     "cta": "Pide tu demo con tus tratamientos"
+    },
+    {
+     "eyebrow": "WEB + ASISTENTE",
+     "name": "Completo",
+     "price": "129 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 990 € · una sola vez",
+     "features": [
+      "Todo lo de Atención 24/7",
+      "Web con dominio .es",
+      "Ficha de Google revisada",
+      "Mejor precio que por separado"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "lead": "Lanzamiento:",
+     "text": "30 % de descuento en la puesta en marcha."
+    },
+    {
+     "text": "Precios sin IVA · Sin permanencia (aviso de 15 días) · Hasta 2 cambios al mes incluidos"
+    }
+   ]
+  },
+  "faq": [
+   {
+    "q": "¿Mis pacientes sabrán que hablan con un asistente?",
+    "a": "Sí. Se presenta como el asistente de la clínica. Es lo honesto y lo que pide la ley."
+   },
+   {
+    "q": "¿Da consejos o diagnósticos?",
+    "a": "No. Solo gestiona citas y dudas de la clínica (precios, horarios, bonos, mutuas). Si alguien describe algo urgente, le indica que llame al 112 o acuda a urgencias y te avisa."
+   },
+   {
+    "q": "¿Y los datos de mis pacientes?",
+    "a": "El asistente solo pide lo necesario para dar la cita. Firmamos contigo el contrato de encargado del tratamiento y los datos son tuyos."
+   },
+   {
+    "q": "¿Puedo mantener mi número de WhatsApp?",
+    "a": "Sí, si usas WhatsApp Business: lo conectamos a tu número y sigues viendo las conversaciones en tu móvil. Si usas el WhatsApp normal, te ayudamos a pasarte a Business sin perder tus chats."
+   }
+  ]
+ },
+ "talleres": {
+  "path": "/talleres",
+  "formNiche": "workshop",
+  "hero": {
+   "eyebrow": "Para talleres mecánicos",
+   "title": "Estás debajo de un coche. Tus clientes no se quedan sin cita.",
+   "subtitle": "Un asistente contesta los WhatsApp de tus clientes, entiende qué necesita el coche, da cita en huecos reales y te deja el trabajo apuntado. Tú, debajo del coche.",
+   "trust": [
+    "Sin permanencia",
+    "Te lo dejamos funcionando",
+    "Soporte en 24 h laborables"
+   ]
+  },
+  "pains": {
+   "title": "¿Te suena?",
+   "items": [
+    {
+     "title": "Estás debajo de un coche y el móvil no para.",
+     "text": "Lo miras al salir y el cliente ya ha escrito a otro taller."
+    },
+    {
+     "title": "“¿Está ya mi coche?”",
+     "text": "Mensajes y llamadas todo el día preguntando lo mismo."
+    },
+    {
+     "title": "Citas apuntadas en un cuaderno.",
+     "text": "Y el lunes tienes tres coches para el mismo elevador."
+    }
+   ]
+  },
+  "steps": {
+   "title": "Cómo funciona",
+   "items": [
+    {
+     "title": "Entiende lo que pide",
+     "text": "Revisión, ruido al frenar, pre-ITV, neumáticos… lo convierte en tu servicio y el tiempo que necesita."
+    },
+    {
+     "title": "Mira tu agenda real",
+     "text": "Solo da huecos libres, por elevador o por mecánico."
+    },
+    {
+     "title": "Reserva y te avisa",
+     "text": "La cita aparece en tu panel con el coche y el trabajo. Presupuestos y diagnósticos te los pasa a ti."
+    },
+    {
+     "title": "Coche listo con un toque",
+     "text": "Desde el panel avisas al cliente por WhatsApp. Y recordatorio de la cita el día antes."
+    }
+   ]
+  },
+  "panelFeatures": [
+   "Agenda por mecánico, por día o por semana",
+   "Cada cliente con sus coches: matrícula, bastidor, km, próxima ITV y ficha técnica en foto",
+   "Trabajos y piezas en cada cita: presupuesto y orden de reparación con firma, para imprimir o en PDF",
+   "Botón «coche listo» que avisa al cliente por WhatsApp",
+   "Conversaciones del asistente y botón para contestar tú"
+  ],
+  "panelTitle": "Tu taller, en un panel",
+  "compare": {
+   "without": {
+    "title": "Sin Vinku",
+    "items": [
+     "Contestas WhatsApp con las manos llenas de grasa.",
+     "Mensajes preguntando si el coche ya está.",
+     "Citas en un cuaderno y elevadores pisados.",
+     "Los mensajes que contestas tarde se van a otro taller."
+    ]
+   },
+   "with": {
+    "title": "Con Vinku",
+    "items": [
+     "El asistente contesta al momento, de día y de noche.",
+     "Cita en huecos reales, con el coche y el trabajo apuntados.",
+     "Avisas de «coche listo» con un toque.",
+     "Recordatorio el día antes de la cita."
+    ]
+   }
+  },
+  "pricing": {
+   "title": "Precio claro, sin permanencia",
+   "plans": [
+    {
+     "eyebrow": "PARA ORGANIZARTE",
+     "name": "Panel",
+     "price": "49 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 290 € · una sola vez",
+     "features": [
+      "Agenda por mecánico y reservas online",
+      "Coches, presupuestos y órdenes de reparación",
+      "Recordatorios de cita",
+      "Control de ventas y resumen diario"
+     ]
+    },
+    {
+     "eyebrow": "RECOMENDADO",
+     "name": "Atención 24/7",
+     "price": "99 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 690 € · una sola vez",
+     "features": [
+      "Todo lo del Panel",
+      "Asistente de WhatsApp y web 24/7",
+      "Citas en tu agenda y avisos",
+      "Aviso de «coche listo» desde el panel",
+      "Revisión mensual del asistente"
+     ],
+     "featured": true,
+     "cta": "Pide tu demo con tus trabajos"
+    },
+    {
+     "eyebrow": "WEB + ASISTENTE",
+     "name": "Completo",
+     "price": "129 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 990 € · una sola vez",
+     "features": [
+      "Todo lo de Atención 24/7",
+      "Web con dominio .es",
+      "Ficha de Google revisada",
+      "Mejor precio que por separado"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "lead": "Lanzamiento:",
+     "text": "30 % de descuento en la puesta en marcha."
+    },
+    {
+     "text": "Precios sin IVA · Sin permanencia (aviso de 15 días) · Hasta 2 cambios al mes incluidos"
+    }
+   ]
+  },
+  "faq": [
+   {
+    "q": "¿Mis clientes sabrán que hablan con un asistente?",
+    "a": "Sí. Se presenta como el asistente del taller. Es lo honesto y lo que pide la ley."
+   },
+   {
+    "q": "¿Da presupuestos?",
+    "a": "No da precios cerrados de reparaciones: recoge lo que le pasa al coche y te lo pasa para que tú lo valores. Sí puede dar los precios fijos que tú le indiques (cambio de aceite, pre-ITV…). El presupuesto lo haces tú en el panel con la mano de obra y las piezas, y lo imprimes o lo mandas en PDF."
+   },
+   {
+    "q": "¿Hace las facturas?",
+    "a": "No. Desde el panel sacas el presupuesto y la orden de reparación firmada; la factura la sigues haciendo en tu programa de siempre, que es el que tiene que cumplir con Verifactu."
+   },
+   {
+    "q": "¿Puedo mantener mi número de WhatsApp?",
+    "a": "Sí, si usas WhatsApp Business: lo conectamos a tu número y sigues viendo las conversaciones en tu móvil. Si usas el WhatsApp normal, te ayudamos a pasarte a Business sin perder tus chats."
+   }
+  ]
+ },
+ "instaladores": {
+  "path": "/instaladores",
+  "formNiche": "installer",
+  "hero": {
+   "eyebrow": "Para electricistas, fontaneros y clima",
+   "title": "Estás subido a una escalera. Tus clientes no se quedan sin respuesta.",
+   "subtitle": "Un asistente contesta los WhatsApp, entiende qué pasa, da cita en el hueco del técnico que toca y apunta la dirección. Al terminar, el parte firmado sale del móvil. Tú, a lo tuyo.",
+   "trust": [
+    "Sin permanencia",
+    "Te lo dejamos funcionando",
+    "Soporte en 24 h laborables"
+   ]
+  },
+  "pains": {
+   "title": "¿Te suena?",
+   "items": [
+    {
+     "title": "Estás en una obra y el móvil no para.",
+     "text": "Cuando contestas, el cliente ya ha llamado a otro."
+    },
+    {
+     "title": "Direcciones apuntadas en un papel.",
+     "text": "Y el técnico llamándote para preguntar dónde era."
+    },
+    {
+     "title": "Partes a mano que se pierden.",
+     "text": "Lo que se hizo y el material, en la libreta o en la cabeza."
+    }
+   ]
+  },
+  "steps": {
+   "title": "Cómo funciona",
+   "items": [
+    {
+     "title": "Entiende lo que pide",
+     "text": "Avería, fuga, instalación o mantenimiento: lo convierte en tu servicio, con su tiempo y el técnico que lo hace."
+    },
+    {
+     "title": "Mira la agenda real",
+     "text": "Solo ofrece huecos libres de ese técnico, dejando margen para el desplazamiento."
+    },
+    {
+     "title": "Apunta la dirección",
+     "text": "La cita llega al panel con el cliente, el trabajo y la dirección, con «Cómo llegar» en un toque."
+    },
+    {
+     "title": "Parte firmado al terminar",
+     "text": "Mano de obra y material desde el móvil, firma del cliente y PDF. Y «voy de camino» por WhatsApp."
+    }
+   ]
+  },
+  "panelFeatures": [
+   "Agenda por técnico, por día o por semana",
+   "Dirección de cada trabajo con «Cómo llegar»",
+   "Trabajos y materiales en cada cita: presupuesto y parte firmado, para imprimir o en PDF",
+   "Aviso «voy de camino» por WhatsApp con un toque",
+   "Fichaje y turnos del equipo (extra Equipo)"
+  ],
+  "panelTitle": "Tu empresa, en un panel",
+  "compare": {
+   "without": {
+    "title": "Sin Vinku",
+    "items": [
+     "Contestas WhatsApp entre trabajo y trabajo.",
+     "Direcciones en papeles y técnicos llamando.",
+     "Partes a mano que hay que pasar a limpio.",
+     "Los mensajes que contestas tarde se van a otro."
+    ]
+   },
+   "with": {
+    "title": "Con Vinku",
+    "items": [
+     "El asistente contesta al momento, de día y de noche.",
+     "Cita en el hueco del técnico, con la dirección apuntada.",
+     "Parte firmado y en PDF desde el móvil.",
+     "Recordatorio el día antes y «voy de camino»."
+    ]
+   }
+  },
+  "pricing": {
+   "title": "Precio claro, sin permanencia",
+   "plans": [
+    {
+     "eyebrow": "PARA ORGANIZARTE",
+     "name": "Panel",
+     "price": "49 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 290 € · una sola vez",
+     "features": [
+      "Agenda por técnico y reservas online",
+      "Partes y presupuestos con firma",
+      "Recordatorios de cita",
+      "Control de ventas y resumen diario"
+     ]
+    },
+    {
+     "eyebrow": "RECOMENDADO",
+     "name": "Atención 24/7",
+     "price": "99 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 690 € · una sola vez",
+     "features": [
+      "Todo lo del Panel",
+      "Asistente de WhatsApp y web 24/7",
+      "Citas en la agenda del técnico",
+      "Revisión mensual del asistente"
+     ],
+     "featured": true,
+     "cta": "Pide tu demo con tus servicios"
+    },
+    {
+     "eyebrow": "WEB + ASISTENTE",
+     "name": "Completo",
+     "price": "129 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 990 € · una sola vez",
+     "features": [
+      "Todo lo de Atención 24/7",
+      "Web con dominio .es",
+      "Ficha de Google revisada",
+      "Mejor precio que por separado"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "lead": "Lanzamiento:",
+     "text": "30 % de descuento en la puesta en marcha."
+    },
+    {
+     "lead": "Extra Equipo:",
+     "text": "turnos y fichaje desde el móvil, 25 €/mes por empresa (hasta 20 empleados)."
+    },
+    {
+     "text": "Precios sin IVA · Sin permanencia (aviso de 15 días) · Hasta 2 cambios al mes incluidos"
+    }
+   ]
+  },
+  "faq": [
+   {
+    "q": "¿Mis clientes sabrán que hablan con un asistente?",
+    "a": "Sí. Se presenta como el asistente de tu empresa. Es lo honesto y lo que pide la ley."
+   },
+   {
+    "q": "¿Da presupuestos?",
+    "a": "No da precios cerrados de instalaciones ni reparaciones: recoge qué necesita el cliente y te lo pasa. Sí puede dar tus precios fijos (visita, mantenimientos…). El presupuesto lo haces tú en el panel con la mano de obra y el material, y lo imprimes o lo mandas en PDF."
+   },
+   {
+    "q": "¿Y las urgencias?",
+    "a": "Tú decides qué hace: dar el teléfono de urgencias de la empresa o buscar el primer hueco. Nunca promete que vais a ir en X minutos si no lo has dicho tú."
+   },
+   {
+    "q": "¿Hace las facturas?",
+    "a": "No. Desde el panel sacas el presupuesto y el parte firmado; la factura la sigues haciendo en tu programa de siempre, que es el que tiene que cumplir con Verifactu."
+   }
+  ]
+ },
+ "tiendas": {
+  "path": "/tiendas",
+  "formNiche": "retail",
+  "hero": {
+   "eyebrow": "Para ferreterías y tiendas de barrio",
+   "title": "Sabes qué se acaba antes de que un cliente te lo pida.",
+   "subtitle": "Subes las ventas del día de tu caja y el panel te dice qué falta, qué se acaba esta semana y qué lleva meses parado. El pedido al proveedor sale con un toque, y un asistente atiende el WhatsApp y apunta los encargos.",
+   "trust": [
+    "Sin permanencia",
+    "Funciona con la caja que ya tienes",
+    "Soporte en 24 h laborables"
+   ]
+  },
+  "pains": {
+   "title": "¿Te suena?",
+   "items": [
+    {
+     "title": "Te das cuenta de que falta cuando lo piden.",
+     "text": "Y el cliente se va a la gran superficie."
+    },
+    {
+     "title": "Dinero parado en la estantería.",
+     "text": "Género que lleva meses sin venderse y que no sabes ni que tienes."
+    },
+    {
+     "title": "El pedido al proveedor, de memoria.",
+     "text": "Mirando estantes un viernes por la tarde."
+    }
+   ]
+  },
+  "steps": {
+   "title": "Cómo funciona",
+   "items": [
+    {
+     "title": "Cargamos tus productos",
+     "text": "Desde el Excel de tu caja o de tu proveedor: código, nombre, coste, precio y mínimo."
+    },
+    {
+     "title": "Subes las ventas del día",
+     "text": "Exportas el informe de ventas de tu TPV y lo subes: el stock se resta solo. No tienes que cambiar de caja."
+    },
+    {
+     "title": "Te avisa de lo que falta",
+     "text": "Sin stock, bajo mínimo, se acaba esta semana o lleva meses parado."
+    },
+    {
+     "title": "Pedido y entrada en un toque",
+     "text": "El pedido a cada proveedor sale listo para enviar; al llegar, das entrada con el albarán."
+    }
+   ]
+  },
+  "panelFeatures": [
+   "Avisos de sin stock, bajo mínimo y «se acaba en X días»",
+   "Pedido sugerido por proveedor, listo para enviar",
+   "Ventas del día importadas de tu TPV (Excel o CSV)",
+   "Entradas con albarán, mermas y recuentos con historial",
+   "Margen por producto y género parado con su valor",
+   "Encargos de clientes por WhatsApp, aceptados con un toque"
+  ],
+  "panelTitle": "Tu tienda, en un panel",
+  "compare": {
+   "without": {
+    "title": "Sin Vinku",
+    "items": [
+     "Te enteras de que falta algo cuando lo piden.",
+     "Pedidos al proveedor de memoria.",
+     "Dinero parado en la estantería sin saberlo.",
+     "Encargos apuntados en papelitos."
+    ]
+   },
+   "with": {
+    "title": "Con Vinku",
+    "items": [
+     "Sabes qué se acaba esta semana.",
+     "El pedido sale con las cantidades sugeridas.",
+     "Ves el género parado y lo que vale.",
+     "Encargos por WhatsApp, ordenados y avisados."
+    ]
+   }
+  },
+  "pricing": {
+   "title": "Precio claro, sin permanencia",
+   "plans": [
+    {
+     "eyebrow": "PARA ORGANIZARTE",
+     "name": "Panel",
+     "price": "49 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 290 € · una sola vez",
+     "features": [
+      "Encargos de clientes",
+      "Control de ventas y resumen diario",
+      "Petición de reseñas",
+      "Clientes y avisos"
+     ]
+    },
+    {
+     "eyebrow": "RECOMENDADO",
+     "name": "Atención 24/7",
+     "price": "99 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 690 € · una sola vez",
+     "features": [
+      "Todo lo del Panel",
+      "Asistente de WhatsApp y web 24/7",
+      "Encargos apuntados por el asistente",
+      "Revisión mensual del asistente"
+     ],
+     "featured": true,
+     "cta": "Pide tu demo con tus productos"
+    },
+    {
+     "eyebrow": "WEB + ASISTENTE",
+     "name": "Completo",
+     "price": "129 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 990 € · una sola vez",
+     "features": [
+      "Todo lo de Atención 24/7",
+      "Web con dominio .es",
+      "Ficha de Google revisada",
+      "Mejor precio que por separado"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "lead": "Extra Stock:",
+     "text": "19 €/mes por tienda (hasta unos 3.000 productos): avisos, pedidos a proveedores y ventas del TPV. La carga de tu catálogo va en la puesta en marcha."
+    },
+    {
+     "lead": "Lanzamiento:",
+     "text": "30 % de descuento en la puesta en marcha."
+    },
+    {
+     "text": "Precios sin IVA · Sin permanencia (aviso de 15 días) · Hasta 2 cambios al mes incluidos"
+    }
+   ]
+  },
+  "faq": [
+   {
+    "q": "¿Tengo que cambiar mi caja o mi TPV?",
+    "a": "No. Funciona con la caja que ya tienes: exportas el informe de ventas del día (Excel o CSV) y lo subes al panel. Si tu TPV lo permite, más adelante lo conectamos para que se haga solo."
+   },
+   {
+    "q": "¿El panel cobra o hace tickets?",
+    "a": "No. Cobrar y hacer tiques o facturas sigue en tu caja, que es la que tiene que cumplir con Verifactu. El panel lleva el stock, los encargos y los avisos."
+   },
+   {
+    "q": "¿Cómo cargo mis productos?",
+    "a": "Nos pasas el Excel de tu caja o de tu proveedor y te los dejamos cargados con su código, coste, precio y stock mínimo."
+   },
+   {
+    "q": "¿El asistente dice si algo está en stock?",
+    "a": "Hoy recoge encargos y pedidos de piezas y te los pasa. Que consulte el stock en directo está en preparación: no lo prometemos hasta tenerlo."
+   }
+  ]
+ },
+ "almacenes": {
+  "path": "/almacenes",
+  "formNiche": "logistics",
+  "hero": {
+   "eyebrow": "Para almacenes y distribuidoras",
+   "title": "Cada pedido sale completo, sin papeles y sin buscar por el almacén.",
+   "subtitle": "Los pedidos entran en una lista con su prioridad. Quien prepara abre el pedido en el móvil, va por el pasillo en orden y lee cada código: si coge algo que no toca, avisa. Al terminar, el stock se descuenta solo.",
+   "trust": [
+    "Sin permanencia",
+    "Con el móvil o el lector que ya tienes",
+    "Soporte en 24 h laborables"
+   ]
+  },
+  "pains": {
+   "title": "¿Te suena?",
+   "items": [
+    {
+     "title": "Pedidos que salen con fallos.",
+     "text": "Una caja de menos, un producto cambiado y una devolución que nadie paga."
+    },
+    {
+     "title": "Solo una persona sabe dónde está cada cosa.",
+     "text": "Y el día que falta, el almacén se para."
+    },
+    {
+     "title": "El stock del ordenador no es el de la estantería.",
+     "text": "Vendes lo que no tienes y tienes lo que no ves."
+    }
+   ]
+  },
+  "steps": {
+   "title": "Cómo funciona",
+   "items": [
+    {
+     "title": "Ordenamos tu almacén en el panel",
+     "text": "Cargamos tus productos con su código y les damos una ubicación: pasillo, estantería y altura, en el orden en que se recorren."
+    },
+    {
+     "title": "Entran los pedidos",
+     "text": "Los creas en un minuto, llegan por teléfono o WhatsApp, o los subes en un Excel. Ves cuáles son urgentes, cuáles van tarde y cuáles no tienen stock."
+    },
+    {
+     "title": "Se preparan con el móvil",
+     "text": "El pedido aparece en el orden del pasillo. Cada código leído suma una unidad; si no es del pedido, avisa."
+    },
+    {
+     "title": "Sale y queda registrado",
+     "text": "Al terminar, el stock se descuenta. Apuntas transportista, bultos y seguimiento, y queda el historial."
+    }
+   ]
+  },
+  "panelFeatures": [
+   "Pedidos con prioridad, fecha límite y aviso de falta de stock",
+   "Preparación en el orden del pasillo, leyendo códigos",
+   "Aviso si se coge un producto que no es del pedido",
+   "Stock descontado al terminar, con historial de cada movimiento",
+   "Ubicaciones por pasillo, estantería y altura",
+   "Recuentos por zona y seguimiento del envío"
+  ],
+  "panelTitle": "Tu almacén, en un panel",
+  "compare": {
+   "without": {
+    "title": "Sin Vinku",
+    "items": [
+     "Hojas de pedido en papel que se pierden.",
+     "Buscas cada producto por todo el almacén.",
+     "Errores que descubre el cliente.",
+     "Stock que no cuadra con la estantería."
+    ]
+   },
+   "with": {
+    "title": "Con Vinku",
+    "items": [
+     "Todos los pedidos en una lista, con su prioridad.",
+     "Recorrido en orden, ubicación por ubicación.",
+     "Cada código se comprueba al cogerlo.",
+     "Stock al día y recuentos por zona."
+    ]
+   }
+  },
+  "pricing": {
+   "title": "Precio claro, sin permanencia",
+   "plans": [
+    {
+     "eyebrow": "PARA ORGANIZARTE",
+     "name": "Panel",
+     "price": "49 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 290 € · una sola vez",
+     "features": [
+      "Pedidos y clientes",
+      "Control de ventas y resumen diario",
+      "Avisos al equipo",
+      "Panel en el móvil"
+     ]
+    },
+    {
+     "eyebrow": "RECOMENDADO",
+     "name": "Atención 24/7",
+     "price": "99 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 690 € · una sola vez",
+     "features": [
+      "Todo lo del Panel",
+      "Asistente de WhatsApp y web 24/7",
+      "Pedidos apuntados por el asistente",
+      "Revisión mensual del asistente"
+     ],
+     "featured": true,
+     "cta": "Pide tu demo con tus productos"
+    },
+    {
+     "eyebrow": "WEB + ASISTENTE",
+     "name": "Completo",
+     "price": "129 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 990 € · una sola vez",
+     "features": [
+      "Todo lo de Atención 24/7",
+      "Web con dominio .es",
+      "Ficha de Google revisada",
+      "Mejor precio que por separado"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "lead": "Extra Almacén:",
+     "text": "59 €/mes + 490 € de puesta en marcha: pedidos de salida, preparación con escáner, ubicaciones y recuentos. Va junto al extra Stock (19 €/mes), que lleva los productos y sus movimientos."
+    },
+    {
+     "lead": "Lanzamiento:",
+     "text": "30 % de descuento en la puesta en marcha."
+    },
+    {
+     "text": "Precios sin IVA · Sin permanencia (aviso de 15 días) · Hasta 2 cambios al mes incluidos"
+    }
+   ]
+  },
+  "faq": [
+   {
+    "q": "¿Necesito lectores o terminales especiales?",
+    "a": "No. Funciona con el móvil: en Android lee los códigos con la cámara. En iPhone, o si prefieres más rapidez, sirve cualquier lector de códigos USB o Bluetooth, o escribir la referencia."
+   },
+   {
+    "q": "¿Saca las etiquetas de envío?",
+    "a": "Las etiquetas las sigues sacando en tu transportista, Sendcloud o Packlink. En el panel apuntas transportista, bultos, peso y número de seguimiento. Si usas Sendcloud o Packlink, podemos conectarlo para que la etiqueta salga desde el panel."
+   },
+   {
+    "q": "¿Factura o hace albaranes valorados?",
+    "a": "No. Facturar sigue en tu programa de facturación, que es el que tiene que cumplir con Verifactu. El panel lleva los pedidos, la preparación y el stock."
+   },
+   {
+    "q": "¿Sirve si ya tengo un programa de gestión?",
+    "a": "Sí. Si tu programa permite exportar productos y pedidos en Excel o CSV, los cargamos así; si tiene conexión, la estudiamos contigo."
+   }
+  ]
+ },
+ "clinicas": {
+  "path": "/clinicas",
+  "formNiche": "dental",
+  "hero": {
+   "eyebrow": "Para clínicas dentales y veterinarias",
+   "title": "La recepción no da abasto. El WhatsApp de la clínica, sí.",
+   "subtitle": "Un asistente contesta los WhatsApp de tus pacientes, da cita en huecos reales de tu agenda y envía los recordatorios. Tu recepción, sin colapsar.",
+   "trust": [
+    "Sin permanencia",
+    "Te lo dejamos funcionando",
+    "Soporte en 24 h laborables"
+   ]
+  },
+  "pains": {
+   "title": "¿Te suena?",
+   "items": [
+    {
+     "title": "La recepción no da abasto.",
+     "text": "Teléfono, mostrador y WhatsApp a la vez, y los mensajes se quedan sin contestar."
+    },
+    {
+     "title": "Citas perdidas.",
+     "text": "Pacientes que se olvidan y un hueco de consulta vacío."
+    },
+    {
+     "title": "Preguntas fuera de horario.",
+     "text": "“¿Abrís el sábado?”, “¿cuánto cuesta una limpieza?”… a las 23:00."
+    }
+   ]
+  },
+  "steps": {
+   "title": "Cómo funciona",
+   "items": [
+    {
+     "title": "Entiende lo que piden",
+     "text": "Limpieza, revisión, vacuna, “me duele una muela”… lo convierte en tu servicio y su duración, sin diagnosticar."
+    },
+    {
+     "title": "Mira tu agenda real",
+     "text": "Ofrece solo huecos libres, por doctor o por veterinario."
+    },
+    {
+     "title": "Reserva y te avisa",
+     "text": "La cita aparece en tu panel. Las urgencias y lo que no sepa te los pasa al momento."
+    },
+    {
+     "title": "Recuerda la cita",
+     "text": "Recordatorio el día antes. Si alguien cancela, el hueco vuelve a estar libre."
+    }
+   ]
+  },
+  "panelFeatures": [
+   "Agenda por doctor, veterinario o peluquería",
+   "Pacientes (o mascotas) con sus citas",
+   "Reserva online sin descargar ninguna app",
+   "Recordatorios de revisiones y vacunas el día antes"
+  ],
+  "panelTitle": "Tu clínica, en un panel",
+  "compare": {
+   "without": {
+    "title": "Sin Vinku",
+    "items": [
+     "La recepción contesta WhatsApp entre paciente y paciente.",
+     "Los mensajes que contestas tarde acaban pidiendo cita en otra clínica.",
+     "Huecos vacíos por olvidos.",
+     "Las mismas preguntas una y otra vez."
+    ]
+   },
+   "with": {
+    "title": "Con Vinku",
+    "items": [
+     "El asistente contesta al momento, de día y de noche.",
+     "Reserva solo en huecos reales y te avisa.",
+     "Recordatorio el día antes; si cancelan, el hueco se libera.",
+     "Precios, horarios y servicios, respondidos con tus datos."
+    ]
+   }
+  },
+  "pricing": {
+   "title": "Precio claro, sin permanencia",
+   "plans": [
+    {
+     "eyebrow": "PARA ORGANIZARTE",
+     "name": "Panel",
+     "price": "49 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 290 € · una sola vez",
+     "features": [
+      "Agenda por profesional y reservas online",
+      "Recordatorios con Confirmo / Cambiar / Anular",
+      "Control de ventas y resumen diario",
+      "Petición de reseñas"
+     ]
+    },
+    {
+     "eyebrow": "RECOMENDADO",
+     "name": "Atención 24/7",
+     "price": "99 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 690 € · una sola vez",
+     "features": [
+      "Todo lo del Panel",
+      "Asistente de WhatsApp y web 24/7",
+      "Reservas en tu agenda y avisos",
+      "Revisión mensual del asistente"
+     ],
+     "featured": true,
+     "cta": "Pide tu demo con tus tratamientos"
+    },
+    {
+     "eyebrow": "WEB + ASISTENTE",
+     "name": "Completo",
+     "price": "129 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 990 € · una sola vez",
+     "features": [
+      "Todo lo de Atención 24/7",
+      "Web con dominio .es",
+      "Ficha de Google revisada",
+      "Mejor precio que por separado"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "lead": "Lanzamiento:",
+     "text": "30 % de descuento en la puesta en marcha."
+    },
+    {
+     "text": "Precios sin IVA · Sin permanencia (aviso de 15 días) · Hasta 2 cambios al mes incluidos"
+    }
+   ]
+  },
+  "faq": [
+   {
+    "q": "¿Mis pacientes sabrán que hablan con un asistente?",
+    "a": "Sí. Se presenta como el asistente de la clínica. Es lo honesto y lo que pide la ley."
+   },
+   {
+    "q": "¿Y las urgencias?",
+    "a": "El asistente no da consejos médicos ni veterinarios. Si alguien escribe con dolor fuerte, un sangrado o una urgencia de su mascota, le da tu teléfono de urgencias o le indica que llame al 112, y te avisa al momento."
+   },
+   {
+    "q": "¿Y los datos de mis pacientes?",
+    "a": "El asistente solo pide lo necesario para dar la cita. Firmamos contigo el contrato de encargado del tratamiento y los datos son tuyos."
+   },
+   {
+    "q": "¿Puedo mantener mi número de WhatsApp?",
+    "a": "Sí, si usas WhatsApp Business: lo conectamos a tu número y sigues viendo las conversaciones en tu móvil. Si usas el WhatsApp normal, te ayudamos a pasarte a Business sin perder tus chats."
+   }
+  ]
+ },
+ "restaurantes": {
+  "path": "/restaurantes",
+  "formNiche": "restaurant",
+  "hero": {
+   "eyebrow": "Para restaurantes y bares",
+   "title": "Sábado, 21:30. Sala llena y el WhatsApp no para. Tranquilo: ya está contestado.",
+   "subtitle": "Un asistente responde y reserva mesa a cualquier hora, tú ves la sala en vivo y las comandas llegan a cocina desde el móvil del camarero. Funciona con la caja que ya tienes.",
+   "trust": [
+    "Sin permanencia",
+    "Te lo dejamos funcionando",
+    "Soporte en 24 h laborables"
+   ]
+  },
+  "pains": {
+   "title": "¿Te suena?",
+   "items": [
+    {
+     "title": "El teléfono suena en plena hora punta.",
+     "text": "Cada llamada sin coger es una mesa para el de al lado."
+    },
+    {
+     "title": "«¿Tenéis algo sin gluten?» a las 00:15.",
+     "text": "Contestas por la mañana, con suerte."
+    },
+    {
+     "title": "Mesas reservadas que no aparecen.",
+     "text": "Y la gente esperando en la puerta."
+    }
+   ]
+  },
+  "steps": {
+   "title": "Pensado para cómo funciona un restaurante",
+   "items": [
+    {
+     "title": "Reserva sola",
+     "text": "Por WhatsApp, web y QR. Elige turno, personas y zona, y pregunta por alergias."
+    },
+    {
+     "title": "Sala en vivo",
+     "text": "Mesas libres, ocupadas hasta que se liberan y por llegar. Sin reserva, en un toque."
+    },
+    {
+     "title": "Comandas a cocina",
+     "text": "Desde el móvil del camarero. Cocina y bebidas en la misma pantalla, y se pueden imprimir."
+    },
+    {
+     "title": "Sabes cómo vas",
+     "text": "Comensales, ticket medio, lo más pedido y coste de personal."
+    }
+   ]
+  },
+  "panelFeatures": [
+   "Plano de sala con mesas libres, ocupadas y por llegar",
+   "Carta con los 14 alérgenos",
+   "Comandas del móvil a la pantalla de cocina",
+   "Ventas del día, ticket medio y lo más pedido"
+  ],
+  "panelTitle": "Tu sala y tu cocina, en un panel",
+  "compare": {
+   "without": {
+    "title": "Sin Vinku",
+    "items": [
+     "WhatsApp sin contestar en hora punta",
+     "Reservas en una libreta",
+     "Comandas en papel que se pierden",
+     "Turnos por WhatsApp",
+     "Sabes cuánto has vendido al cerrar la caja"
+    ]
+   },
+   "with": {
+    "title": "Con Vinku",
+    "items": [
+     "Reservas a cualquier hora, también por WhatsApp",
+     "Sala en vivo en el móvil",
+     "Comandas a cocina al momento",
+     "Turnos y fichaje en el mismo panel",
+     "Cómo vas, cada día"
+    ]
+   }
+  },
+  "pricing": {
+   "title": "Precio claro, sin permanencia",
+   "plans": [
+    {
+     "eyebrow": "SIN ASISTENTE",
+     "name": "Panel",
+     "price": "49 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 290 € · una sola vez",
+     "features": [
+      "Reservas online",
+      "Sala en vivo",
+      "Carta con alérgenos",
+      "Recordatorios",
+      "Control del negocio"
+     ]
+    },
+    {
+     "eyebrow": "RECOMENDADO",
+     "name": "Sala 24/7",
+     "price": "99 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 690 € · una sola vez",
+     "features": [
+      "Todo lo de Panel",
+      "Asistente de IA en WhatsApp y en la web"
+     ],
+     "featured": true,
+     "cta": "Pide tu demo con tu sala"
+    },
+    {
+     "eyebrow": "TODO INCLUIDO",
+     "name": "Restaurante Completo",
+     "price": "169 €",
+     "period": "/mes + IVA",
+     "setup": "Puesta en marcha: 990 € · una sola vez",
+     "features": [
+      "Todo lo de Sala 24/7",
+      "Comandero y pantalla de cocina",
+      "Equipo: turnos y fichaje",
+      "Web, dominio y ficha de Google"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "lead": "Extras:",
+     "text": "comandero y pantalla de cocina +29 €/mes · Equipo (turnos y fichaje) +25 €/mes por negocio, hasta 20 empleados."
+    },
+    {
+     "lead": "Lanzamiento:",
+     "text": "30 % de descuento en la puesta en marcha."
+    },
+    {
+     "text": "Funciona con la caja que ya tienes: el cobro sigue en tu TPV."
+    },
+    {
+     "text": "Sin permanencia."
+    }
+   ]
+  },
+  "faq": [
+   {
+    "q": "¿Tengo que cambiar mi TPV?",
+    "a": "No. Funciona con la caja que ya tienes. Si tu TPV lo permite, lo conectamos."
+   },
+   {
+    "q": "¿El comandero cobra?",
+    "a": "No. Toma nota y lo manda a cocina; el cobro sigue en tu caja."
+   },
+   {
+    "q": "¿Y los alérgenos?",
+    "a": "El asistente informa según tu carta y nunca garantiza «sin». Si no está seguro, pasa la pregunta al restaurante."
+   },
+   {
+    "q": "¿Cómo meto la carta?",
+    "a": "Con una foto: la IA saca platos, precios y alérgenos, y tú lo revisas."
+   }
+  ]
+ }
+}
