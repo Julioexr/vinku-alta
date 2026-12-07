@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Reel · Suena el teléfono en el taller</title>
+<!--
+  Plantilla de reel de Vinku (1080 × 1920, 9:16).
+  Cada elemento animado lleva:
+    data-in="segundo en que aparece"  data-out="segundo en que desaparece" (opcional)
+    data-anim="up | fade | pop | left"  (cómo entra; por defecto fade)
+  La duración total va en <body data-duration="…">.
+  render_reel.py lo graba fotograma a fotograma a 30 fps y lo pasa a MP4.
+  Zonas seguras de Instagram: nada importante en los 250 px de arriba, los 420 px de abajo ni los 140 px de la derecha.
+-->
+<style>
+  body { margin: 0; }
+  .stage { width: 1080px; height: 1920px; position: relative; overflow: hidden; background: #FBF6EF; color: #2A211B; font-family: 'DM Sans', system-ui, sans-serif; }
+  .serif { font-family: Fraunces, Georgia, serif; font-weight: 600; letter-spacing: -1.5px; }
+  .em { font-style: italic; font-weight: 500; color: #C4532F; }
+  .abs { position: absolute; }
+  .logo { top: 120px; left: 90px; height: 60px; }
+  .chip { padding: 10px 20px; border-radius: 999px; background: #F1DFC8; font-size: 24px; font-weight: 600; color: #6B5E53; }
+  .phone { left: 150px; top: 760px; width: 780px; height: 1300px; border-radius: 72px; background: #FFFFFF; border: 3px solid #E6D9C8; box-shadow: 0 30px 80px rgba(42,33,27,.12); overflow: hidden; }
+  .wa-head { height: 120px; background: #1E5470; color: #fff; display: flex; align-items: center; gap: 22px; padding: 0 40px; font-size: 32px; font-weight: 700; }
+  .lbl { display: block; font-size: 20px; font-weight: 700; color: #6B5E53; margin-bottom: 6px; letter-spacing: .5px; }
+  .wa-head .av { width: 68px; height: 68px; border-radius: 50%; background: #F6DDD2; color: #C4532F; display: grid; place-items: center; font-family: Fraunces, Georgia, serif; font-size: 34px; }
+  .wa-head small { display: block; font-size: 22px; font-weight: 500; opacity: .8; }
+  .chat { position: absolute; top: 150px; left: 36px; right: 36px; display: flex; flex-direction: column; gap: 22px; }
+  .msg { max-width: 560px; padding: 22px 28px; border-radius: 30px; font-size: 32px; line-height: 1.3; }
+  .me { align-self: flex-end; background: #DCEFD9; border-bottom-right-radius: 8px; }
+  .bot { align-self: flex-start; background: #F4EEE6; border-bottom-left-radius: 8px; }
+  .time { display: block; font-size: 20px; color: #6B5E53; margin-top: 6px; text-align: right; }
+  .agenda { position: absolute; inset: 0; background: #FBF6EF; padding: 48px 40px; display: flex; flex-direction: column; gap: 22px; }
+  .row { display: flex; align-items: center; gap: 24px; background: #fff; border: 2px solid #E6D9C8; border-radius: 26px; padding: 26px 28px; font-size: 32px; }
+  .row b { width: 110px; }
+  .row.new { border-color: #C4532F; box-shadow: 0 0 0 6px rgba(196,83,47,.15); }
+  .tag { margin-left: auto; padding: 8px 16px; border-radius: 999px; font-size: 22px; font-weight: 700; }
+  .end { inset: 0; background: #1E5470; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 46px; text-align: center; padding: 0 120px 200px; }
+</style>
+</head>
+<body data-duration="18">
+<div class="stage">
+  <img class="abs logo" src="../_kit/logo/vinku-logo-horizontal.svg" alt="Vinku" data-in="0" data-out="14.4">
+
+  <!-- Escena 1: gancho -->
+  <div class="abs serif" style="top: 300px; left: 90px; right: 140px; font-size: 104px; line-height: 1.02" data-in="0.2" data-out="10.0" data-anim="up">Son las 11:20.</div>
+  <div class="abs serif em" style="top: 430px; left: 90px; right: 140px; font-size: 68px; line-height: 1.06" data-in="0.9" data-out="10.0" data-anim="up">Estás debajo de un coche y suena el teléfono.</div>
+
+  <!-- Escena 3: la cita ya está -->
+  <div class="abs serif" style="top: 300px; left: 90px; right: 140px; font-size: 92px; line-height: 1.02" data-in="10.2" data-out="14.4" data-anim="up">Al terminar,</div>
+  <div class="abs serif em" style="top: 410px; left: 90px; right: 140px; font-size: 72px; line-height: 1.05" data-in="10.6" data-out="14.4" data-anim="up">la cita ya está en el panel.</div>
+  <div class="abs" style="top: 640px; left: 90px" data-in="2.6" data-out="14.4"><span class="chip">Datos de ejemplo</span></div>
+
+  <!-- Móvil -->
+  <div class="abs phone" style="top: 720px" data-in="2.2" data-out="14.4" data-anim="up">
+    <div class="wa-head"><span class="av">&#9742;</span><div>Llamada · Taller Ruedas Norte<small>La atiende el asistente de voz</small></div></div>
+    <div class="chat">
+      <div class="msg bot" data-in="3.0" data-anim="pop"><span class="lbl">ASISTENTE</span>Taller Ruedas Norte, buenos días. ¿En qué te ayudo?</div>
+      <div class="msg me" data-in="4.6" data-anim="pop"><span class="lbl">CLIENTE</span>Se me ha encendido la luz del aceite. ¿Me lo miráis esta semana?</div>
+      <div class="msg bot" data-in="6.6" data-anim="pop"><span class="lbl">ASISTENTE</span>Claro. Tengo el jueves a las 9:00 o el viernes a las 16:30.</div>
+      <div class="msg me" data-in="8.4" data-anim="pop"><span class="lbl">CLIENTE</span>El jueves a las 9, perfecto.</div>
+    </div>
+    <div class="agenda" data-in="10.2" data-anim="fade">
+      <div style="font-size: 26px; color: #6B5E53">Llamadas de hoy · Taller Ruedas Norte</div>
+      <div class="row"><b>09:42</b>Horario del sábado<span class="tag" style="background:#F1DFC8;color:#6B5E53">Resuelta</span></div>
+      <div class="row"><b>10:15</b>Cambiar cita · Rubén A.<span class="tag" style="background:#F1DFC8;color:#6B5E53">Movida</span></div>
+      <div class="row new" data-in="11.0" data-anim="pop"><b>11:21</b>Luz del aceite · Ibiza<span class="tag" style="background:#C4532F;color:#fff;white-space:nowrap">Jue 9:00</span></div>
+      <div style="background: #fff; border: 2px solid #E6D9C8; border-radius: 26px; padding: 24px 28px; font-size: 28px; line-height: 1.35" data-in="11.8" data-anim="up"><b style="display:block; font-size: 22px; color: #6B5E53; margin-bottom: 6px">RESUMEN DE LA LLAMADA</b>Cliente nuevo. Revisar nivel de aceite y posible fuga. Confirmación enviada por WhatsApp.</div>
+    </div>
+  </div>
+
+  <!-- Escena final -->
+  <div class="abs end" data-in="14.4" data-anim="fade">
+    <img src="../_kit/logo/vinku-logo-horizontal-claro.svg" alt="Vinku" style="height: 96px">
+    <div class="serif" style="font-size: 84px; line-height: 1.05">Tu teléfono, atendido<br><span style="font-style: italic; font-weight: 500; color: #F6DDD2">aunque tengas las manos ocupadas.</span></div>
+    <div style="font-size: 36px; opacity: .9">Pide una demo en vinku.es<br>Te lo dejamos funcionando.</div>
+  </div>
+</div>
+<script src="reel.js"></script>
+</body>
+</html>
