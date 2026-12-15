@@ -7,3 +7,5 @@ Página pública del formulario de alta de clientes de Vinku (`index.html`, sin 
 - Sin `?t=` muestra un aviso de enlace no válido.
 
 No guardes aquí datos de clientes ni secretos: el repositorio es público.
+
+Antes de subir cambios, revisa con `/code-review` de Claude Code: sigue las normas de `REVIEW.md`.
