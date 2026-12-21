@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Reel · Kira no se está quieta</title>
+<!--
+  Reel de Vinku (1080 × 1920, 9:16), copiado de _kit/reel/ejemplo-2347.html.
+  Cada elemento animado lleva:
+    data-in="segundo en que aparece"  data-out="segundo en que desaparece" (opcional)
+    data-anim="up | fade | pop | left"  (cómo entra; por defecto fade)
+  La duración total va en <body data-duration="…">.
+  Zonas seguras de Instagram: nada importante en los 250 px de arriba, los 420 px de abajo ni los 140 px de la derecha.
+-->
+<style>
+  body { margin: 0; }
+  .stage { width: 1080px; height: 1920px; position: relative; overflow: hidden; background: #FBF6EF; color: #2A211B; font-family: 'DM Sans', system-ui, sans-serif; }
+  .serif { font-family: Fraunces, Georgia, serif; font-weight: 600; letter-spacing: -1.5px; }
+  .em { font-style: italic; font-weight: 500; color: #C4532F; }
+  .abs { position: absolute; }
+  .logo { top: 120px; left: 90px; height: 60px; }
+  .chip { padding: 10px 20px; border-radius: 999px; background: #F1DFC8; font-size: 24px; font-weight: 600; color: #6B5E53; }
+  .phone { left: 150px; top: 760px; width: 780px; height: 1300px; border-radius: 72px; background: #FFFFFF; border: 3px solid #E6D9C8; box-shadow: 0 30px 80px rgba(42,33,27,.12); overflow: hidden; }
+  .wa-head { height: 120px; background: #1E5470; color: #fff; display: flex; align-items: center; gap: 22px; padding: 0 40px; font-size: 32px; font-weight: 700; }
+  .wa-head .av { width: 68px; height: 68px; border-radius: 50%; background: #F6DDD2; color: #C4532F; display: grid; place-items: center; font-family: Fraunces, Georgia, serif; font-size: 34px; }
+  .wa-head small { display: block; font-size: 22px; font-weight: 500; opacity: .8; }
+  .chat { position: absolute; top: 150px; left: 36px; right: 36px; display: flex; flex-direction: column; gap: 22px; }
+  .msg { max-width: 560px; padding: 22px 28px; border-radius: 30px; font-size: 32px; line-height: 1.3; }
+  .me { align-self: flex-end; background: #DCEFD9; border-bottom-right-radius: 8px; }
+  .bot { align-self: flex-start; background: #F4EEE6; border-bottom-left-radius: 8px; }
+  .time { display: block; font-size: 20px; color: #6B5E53; margin-top: 6px; text-align: right; }
+  .panel { position: absolute; inset: 0; background: #FBF6EF; padding: 48px 40px; display: flex; flex-direction: column; gap: 22px; }
+  .row { display: flex; align-items: center; gap: 20px; background: #fff; border: 2px solid #E6D9C8; border-radius: 26px; padding: 24px 28px; font-size: 30px; }
+  .row small { display: block; font-size: 22px; color: #6B5E53; margin-top: 2px; }
+  .row.new { border-color: #C4532F; box-shadow: 0 0 0 6px rgba(196,83,47,.15); }
+  .tag { margin-left: auto; padding: 8px 16px; border-radius: 999px; font-size: 22px; font-weight: 700; white-space: nowrap; }
+  .end { inset: 0; background: #1E5470; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 46px; text-align: center; padding: 0 120px 200px; }
+  .buzz { background: #fff; border: 2px solid #E6D9C8; border-radius: 28px; padding: 20px 28px; font-size: 32px; box-shadow: 0 16px 40px rgba(42,33,27,.10); white-space: nowrap; }
+  .buzz small { display: block; font-size: 22px; color: #6B5E53; margin-bottom: 2px; }
+</style>
+</head>
+<body data-duration="17.5">
+<div class="stage">
+  <img class="abs logo" style="top: 252px; height: 54px" src="../_kit/logo/vinku-logo-horizontal.svg" alt="Vinku" data-in="0" data-out="13.8">
+
+  <!-- Escena 1: gancho -->
+  <div class="abs serif" style="top: 330px; left: 90px; right: 140px; font-size: 96px; line-height: 1.02" data-in="0.1" data-out="9.8" data-anim="up">Kira no se está quieta.</div>
+  <div class="abs serif em" style="top: 445px; left: 90px; right: 140px; font-size: 84px; line-height: 1.05" data-in="0.9" data-out="9.8" data-anim="up">Y el móvil, tampoco.</div>
+
+  <!-- Kira en la camilla (dibujo propio) -->
+  <div class="abs" style="top: 640px; left: 150px; width: 640px; height: 740px" data-in="0.1" data-out="3.0" data-anim="up">
+    <svg width="640" height="740" viewBox="0 0 640 740" fill="none" style="overflow: visible">
+      <circle cx="320" cy="380" r="300" fill="#F6DDD2"/>
+      <g data-wag="16" data-hz="2.6" style="transform-origin: 462px 560px"><path d="M455 575 C 540 560 575 500 560 430" stroke="#B98452" stroke-width="40" stroke-linecap="round"/></g>
+      <path d="M190 660 C 185 500 235 430 320 430 S 475 500 470 660 Z" fill="#C99561"/>
+      <path d="M262 660 C 258 570 280 500 320 500 S 382 570 378 660 Z" fill="#FBF6EF"/>
+      <g data-wag="7" data-hz="1.3" style="transform-origin: 320px 440px">
+        <path d="M205 190 C 130 180 105 290 140 370 C 160 400 205 380 215 330 Z" fill="#8A5A34"/>
+        <path d="M435 190 C 510 180 535 290 500 370 C 480 400 435 380 425 330 Z" fill="#8A5A34"/>
+        <path d="M320 140 C 220 140 185 215 190 300 C 195 395 250 440 320 440 S 445 395 450 300 C 455 215 420 140 320 140 Z" fill="#C99561"/>
+        <path d="M320 150 C 296 200 296 250 262 310 C 240 390 280 432 320 432 S 400 390 378 310 C 344 250 344 200 320 150 Z" fill="#FBF6EF"/>
+        <circle cx="256" cy="272" r="17" fill="#2A211B"/><circle cx="384" cy="272" r="17" fill="#2A211B"/>
+        <circle cx="262" cy="266" r="5" fill="#fff"/><circle cx="390" cy="266" r="5" fill="#fff"/>
+        <path d="M296 372 C 296 420 306 430 320 430 S 344 420 344 372 Z" fill="#E0714B"/>
+        <path d="M320 345 V 368 M320 368 C 306 386 282 384 274 366 M320 368 C 334 386 358 384 366 366" stroke="#2A211B" stroke-width="7" stroke-linecap="round"/>
+        <path d="M290 320 C 290 304 350 304 350 320 C 350 338 332 350 320 350 S 290 338 290 320 Z" fill="#2A211B"/>
+      </g>
+      <path d="M232 462 C 280 492 360 492 408 462 L 414 488 C 362 520 278 520 226 488 Z" fill="#1E5470"/>
+      <rect x="40" y="655" width="560" height="34" rx="17" fill="#1E5470"/>
+    </svg>
+  </div>
+  <div class="abs buzz" style="top: 670px; left: 560px" data-in="1.2" data-out="3.0" data-anim="pop"><small>WhatsApp · 11:05</small>¿Tenéis hueco?</div>
+  <div class="abs buzz" style="top: 1370px; left: 330px" data-in="1.8" data-out="3.0" data-anim="pop"><small>WhatsApp · 11:06</small>¿Le toca la vacuna?</div>
+
+  <!-- Escena 2: la cita ya está -->
+  <div class="abs serif" style="top: 330px; left: 90px; right: 140px; font-size: 92px; line-height: 1.02" data-in="10.0" data-out="13.8" data-anim="up">Tú, con Kira.</div>
+  <div class="abs serif em" style="top: 440px; left: 90px; right: 140px; font-size: 84px; line-height: 1.02" data-in="10.4" data-out="13.8" data-anim="up">La cita, en la agenda.</div>
+  <div class="abs" style="top: 675px; left: 90px" data-in="3.0" data-out="13.8"><span class="chip">Datos de ejemplo</span></div>
+
+  <!-- Móvil -->
+  <div class="abs phone" data-in="3.0" data-out="13.8" data-anim="up">
+    <div class="wa-head"><span class="av">M</span><div>Marina · Tobi<small>WhatsApp · asistente de Vinku</small></div></div>
+    <div class="chat">
+      <div class="msg me" data-in="3.7" data-anim="pop">Hola! A Tobi le toca la vacuna. ¿Tenéis hueco estos días?<span class="time">11:06</span></div>
+      <div class="msg bot" data-in="5.4" data-anim="pop">¡Hola, Marina! Sí: martes a las 17:00 o miércoles a las 10:30.<span class="time">11:06</span></div>
+      <div class="msg me" data-in="7.2" data-anim="pop">El martes a las 5<span class="time">11:07</span></div>
+      <div class="msg bot" data-in="8.2" data-anim="pop">Hecho ✅ Os esperamos.<span class="time">11:07</span></div>
+    </div>
+    <div class="panel" data-in="10.0" data-anim="fade">
+      <div style="font-size: 26px; color: #6B5E53">Martes · Veterinaria La Encina</div>
+      <div class="row"><div>16:00 · Nala<small>Revisión · Andrés P.</small></div><span class="tag" style="background:#F1DFC8;color:#4E6830">Confirmada</span></div>
+      <div class="row"><div>16:30 · Simba<small>Corte de uñas · Lola F.</small></div><span class="tag" style="background:#F1DFC8;color:#4E6830">Confirmada</span></div>
+      <div class="row new" data-in="10.8" data-anim="pop"><div>17:00 · Tobi<small>Vacuna · Marina S.</small></div><span class="tag" style="background:#C4532F;color:#fff">Nueva</span></div>
+      <div style="font-size: 26px; color: #C4532F; font-weight: 700; padding-left: 6px" data-in="11.4">Con recordatorio el día antes.</div>
+    </div>
+  </div>
+
+  <!-- Escena final -->
+  <div class="abs end" data-in="13.8" data-anim="fade">
+    <img src="../_kit/logo/vinku-logo-horizontal-claro.svg" alt="Vinku" style="height: 96px">
+    <div class="serif" style="font-size: 84px; line-height: 1.05">Tú cuidas de ellos.<br><span style="font-style: italic; font-weight: 500; color: #F6DDD2">El WhatsApp, atendido.</span></div>
+    <div style="font-size: 36px; opacity: .9">Pide una demo en vinku.es<br>Te lo dejamos funcionando.</div>
+  </div>
+</div>
+<script src="reel.js"></script>
+</body>
+</html>
